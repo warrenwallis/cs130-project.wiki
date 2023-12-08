@@ -1,9 +1,7 @@
-# User Manual
 Use a combination of description text and (final) screenshots to explain how your application works for your target
 users. Add a section for describing how to install/deploy your application. The rest of the
 sections should describe how the users can use the app (steps augmented with pictures).
-
-## Install the Application
+# How To: Install the Application
 
 Run `git clone https://github.com/warrenwallis/cs130-project.git` to clone the repository to your local device.
 
@@ -14,7 +12,7 @@ Run 'npm run dev' to view the application.
 Go to [http://localhost:3000](http://localhost:3000) . 
 This link should be displayed on your terminal after completing the above steps. 
 
-## Using the Application
+# How To: Use the Application
 When the application starts, you will see the landing page. From here, you can either login to an existing or create a new account.
 ![Landing](https://github.com/warrenwallis/cs130-project/assets/114842022/3617b3ee-3d10-471a-b917-8b8dedfb6d04)
 
