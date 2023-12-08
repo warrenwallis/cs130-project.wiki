@@ -1,9 +1,6 @@
-Use a combination of description text and (final) screenshots to explain how your application works for your target
-users. Add a section for describing how to install/deploy your application. The rest of the
-sections should describe how the users can use the app (steps augmented with pictures).
-
 When the application starts, you will see the landing page. From here, you can either login to an existing or create a new account.
 ![Landing](https://github.com/warrenwallis/cs130-project/assets/114842022/3617b3ee-3d10-471a-b917-8b8dedfb6d04)
+
 
 # Create a New Account
 From the landing page, click *Register* to create an account.
@@ -31,3 +28,11 @@ From here, you can enter your login information. Then, click *Login* to login to
 ![Login-Info](https://github.com/warrenwallis/cs130-project/assets/114842022/69d890b6-3579-41f5-ac2d-3d27c313bfd1)
 
 Congrats! You have logged in. Now, you will be redirected to the home page to start your queries!
+![Home](https://github.com/warrenwallis/cs130-project/assets/114842022/dce9cde4-2cf1-451e-998e-033e989b13cb)
+
+# Asking Questions
+To ask questions, you can type them into the chat bar on the bottom of the screen.
+![Population-Query](https://github.com/warrenwallis/cs130-project/assets/114842022/9a876d46-467e-4524-9007-b957f80d0c5c)
+
+Once you click *Send*, the application will send your query, and generate a response. This might take a bit, so be patient! Eventually, the application will present your result. It will first display the answer to your query, before showing you the SQL translation of both your query and your result.
+![Population](https://github.com/warrenwallis/cs130-project/assets/114842022/7e581976-88a2-4b31-a7aa-6da847c0542b)
