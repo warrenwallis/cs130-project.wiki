@@ -14,6 +14,7 @@ From here, you can enter your information. Then, click *Create Account* to creat
 
 Congrats! You have created your account. Now, you will be redirected to the login page to log into your account!
 
+
 # Login to an Existing Account
 From the landing page, click *Login* to login to your existing account.
 ![Landing-Login](https://github.com/warrenwallis/cs130-project/assets/114842022/c1afb53e-e596-4931-bb00-3cce9410c193)
@@ -30,9 +31,23 @@ From here, you can enter your login information. Then, click *Login* to login to
 Congrats! You have logged in. Now, you will be redirected to the home page to start your queries!
 ![Home](https://github.com/warrenwallis/cs130-project/assets/114842022/dce9cde4-2cf1-451e-998e-033e989b13cb)
 
-# Asking Questions
+
+# Ask Questions
 To ask questions, you can type them into the chat bar on the bottom of the screen.
 ![Population-Query](https://github.com/warrenwallis/cs130-project/assets/114842022/9a876d46-467e-4524-9007-b957f80d0c5c)
 
 Once you click *Send*, the application will send your query, and generate a response. This might take a bit, so be patient! Eventually, the application will present your result. It will first display the answer to your query, before showing you the SQL translation of both your query and your result.
 ![Population](https://github.com/warrenwallis/cs130-project/assets/114842022/7e581976-88a2-4b31-a7aa-6da847c0542b)
+
+
+# Add a New Chat
+To add a new chat, type the name for your new chat page in the input box in the lower-left corner.  
+![Create-Population](https://github.com/warrenwallis/cs130-project/assets/114842022/307788cd-65a9-46e1-8c97-09f9db3dcc11)
+
+Then, click *Add*, and you will see a new chat page form in the navigation tab on the left of the screen.
+![Population](https://github.com/warrenwallis/cs130-project/assets/114842022/26554a3d-9c4f-42dc-b303-f989d26c9099)
+
+# View Previous Chats
+From the home screen, on the left side of the screen, you can see a list of your previous saved chats. From there, you can click on any one of them to bring up a previous chat page.
+![Capital](https://github.com/warrenwallis/cs130-project/assets/114842022/9ce1f79d-de0f-4d25-b527-4050ada3d02e)
+
